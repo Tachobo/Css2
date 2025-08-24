@@ -1,0 +1,24 @@
+p {
+color: blue;
+font-size: xx-large;
+}
+
+.destacado {
+font-weight: bold;
+color: rosybrown;
+text-decoration: underline;
+}
+
+#importante {
+font-size: 20px;
+color: salmon;
+}
+*
+{
+    border: 3px dashed #a9db34;
+    border-radius: 20px;
+}
+.destacado ~ p {
+    color: rgba(79, 14, 199, 0.856) !important;
+    font-style: italic;
+}
